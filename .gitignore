@@ -1,0 +1,12 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+.env
+
+# OS/Editor
+.DS_Store
+*.log
